@@ -1,0 +1,10 @@
+python3 webAnalyzer.py www.google.ca
+python3 webAnalyzer.py http://www.google.ca
+python3 webAnalyzer.py https://www.google.ca
+python3 webAnalyzer.py www.uvic.ca
+python3 webAnalyzer.py http://www.uvic.ca
+python3 webAnalyzer.py https://www.uvic.ca
+python3 webAnalyzer.py http://youtube.com  
+python3 webAnalyzer.py http://httpbin.org/basic-auth/user/passwd
+python3 webAnalyzer.py www.uvicc.ca
+python3 webAnalyzer.py http://neverssl.com/

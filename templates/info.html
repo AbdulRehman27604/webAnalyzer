@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Website Info</title>
+
+  <style>
+    /* --- Reset and layout --- */
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #0f172a; /* deep navy */
+      font-family: 'BBH Sans Bartle', 'Courier New', monospace;
+      color: #e2e8f0; /* soft light text */
+    }
+
+    /* --- Info box --- */
+    pre {
+      background: #1e293b; /* slate gray-blue */
+      padding: 2rem 3rem;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 150, 255, 0.2);
+      font-size: 1rem;
+      line-height: 1.6;
+      overflow-x: auto;
+      max-width: 800px;
+      max-height: 80vh;
+      border: 1px solid #334155;
+      color: #f1f5f9;
+    }
+
+    /* --- Optional glowing header --- */
+    h1 {
+      position: absolute;
+      top: 40px;
+      text-align: center;
+      width: 100%;
+      font-size: 2rem;
+      color: #38bdf8;
+      text-shadow: 0 0 10px rgba(56, 189, 248, 0.6);
+      letter-spacing: 1px;
+    }
+
+    /* --- Scrollbar for large output --- */
+    pre::-webkit-scrollbar {
+      width: 8px;
+    }
+    pre::-webkit-scrollbar-thumb {
+      background-color: #475569;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Website Analysis Report</h1>
+  <pre>{{ data }}</pre>
+
+</body>
+</html>

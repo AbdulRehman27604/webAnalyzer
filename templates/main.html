@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WebAnalyzer</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;      /* stack heading and form */
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #141e30, #243b55);
+      font-family: 'BBH Sans Bartle', Arial, sans-serif;
+      color: #f8fafc;
+    }
+
+    h1 {
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+      text-align: center;
+      text-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
+    }
+
+    form {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(8px);
+      padding: 2rem 3rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      text-align: center;
+    }
+
+    label {
+      font-size: 1.1rem;
+    }
+
+    input[type="text"] {
+      width: 300px;
+      padding: 10px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 6px;
+      outline: none;
+      font-size: 16px;
+      background-color: #f1f5f9;
+    }
+
+    input[type="submit"] {
+      margin-top: 15px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #38bdf8;
+      color: #0f172a;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #0ea5e9;
+      color: white;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to WebAnalyzer 🌐</h1>
+
+  <form method="POST">
+    <label for="web_url">Enter a website URL:</label><br><br>
+    <input type="text" id="web_url" name="web_url" placeholder="www.example.com" required>
+    <br>
+    <input type="submit" value="Analyze">
+  </form>
+
+</body>
+</html>
